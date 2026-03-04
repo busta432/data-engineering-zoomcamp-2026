@@ -1,0 +1,8 @@
+.env
+*.json
+__pycache__/
+.venv/
+taget/
+dbt_packages/
+.terraform/
+*.tfstate*
